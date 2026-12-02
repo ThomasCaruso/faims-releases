@@ -1,13 +1,23 @@
-# FAIMS releases
+# FAIMS for Windows
 
-FAIMS is a local career workspace for students. Use it to track roles and contacts, keep up with deadlines, and prepare drafts. Your workspace stays on your computer.
+FAIMS helps students find internships, prepare application drafts and keep track of next steps. The workspace stays on your computer.
 
-## Install on Windows
+## Install
 
-1. Open [Releases](https://github.com/ThomasCaruso/faims-releases/releases) and download the Windows installer for the version you want.
-2. Extract the entire Windows download. In the extracted folder, open **Install FAIMS.cmd** and follow the prompts. FAIMS opens its dashboard when setup finishes.
-3. If Windows says **Windows protected your PC**, confirm you downloaded the installer from this repository. Then select **More info** → **Run anyway**. FAIMS builds for Windows are unsigned. Keep SmartScreen enabled.
+1. Download the Windows ZIP from [Releases](https://github.com/ThomasCaruso/faims-releases/releases).
+2. Extract the whole ZIP and open **Install FAIMS**. Then choose **Find internships first** in your browser.
+3. To open it later, search for **FAIMS** in the Windows Start menu.
 
-When a Mac build is available, download its archive from Releases, extract it, and follow the installation instructions included with that build.
+This is an unsigned Windows preview. Use the download from this repository and contact the person who sent you FAIMS if Windows blocks it. Email and Claude are optional.
 
-The Releases page will show downloads when a public build is available.
+## Updates
+
+FAIMS checks for updates while it is running. When a verified update is ready, choose **Restart to update**. The previous version remains available in settings if you need to switch back.
+
+If you already installed the original Windows preview, quit FAIMS from the notification area near the clock. Open Windows PowerShell and run this line once to open the preview with its update feed.
+
+```powershell
+$env:FAIMS_UPDATE_FEED = 'https://raw.githubusercontent.com/ThomasCaruso/faims-releases/main/update-manifest.json'; Start-Process (Join-Path $env:LOCALAPPDATA 'FAIMS/app/FAIMS.exe')
+```
+
+In FAIMS, choose **Settings → Check for updates → Download update → Restart to update**. Later versions check automatically. To reopen the updated app, use the FAIMS icon near the clock or pin the installed FAIMS app to your taskbar when it opens.
