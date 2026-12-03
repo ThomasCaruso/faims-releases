@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "version": "1.0.0-rc5",
+  "version": "1.0.0-rc6",
   "released": "2026-12-02",
-  "notes": "FAIMS checks and downloads updates automatically on Windows. Restart when you are ready.",
+  "notes": "Guided first launch for your search, resume, email, and Claude. The Claude extension is included.",
   "releases": {
     "windows-x86_64": {
-      "version": "1.0.0-rc5",
-      "file": "FAIMS-1.0.0-rc5-windows-x86_64.exe",
-      "sha256": "db00f09bae2c9067165f39b1968a82d63dbff78c9129e62ec1afc3f46aeee47b",
-      "size": 31427772
+      "version": "1.0.0-rc6",
+      "file": "FAIMS-1.0.0-rc6-windows-x86_64.exe",
+      "sha256": "e1b79ac31b520759c476f9f6d0e03c10a6b29d5f0d96403ffc8f2096fe7a6814",
+      "size": 31458720
     }
   }
 }
